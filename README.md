@@ -1,16 +1,32 @@
-## Hi there 👋
 
-<!--
-**jacksonquirinodev/jacksonquirinodev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Olá! Eu sou Jackson 👋
 
-Here are some ideas to get you started:
+### Desenvolvedor Backend | Python & Django
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Sou Analista de Suporte N2 em transição para desenvolvimento de software, com foco em Backend, automação de processos e desenvolvimento de APIs REST.
+
+Tenho desenvolvido projetos utilizando Python, Django, PostgreSQL e Playwright, buscando criar soluções que automatizem tarefas e otimizem processos.
+
+---
+
+### 🛠️ Tecnologias e ferramentas
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,django,postgres,git,github,vscode,linux,html,css,js,aws,sql,docker" />
+</p>
+
+---
+
+### 📂 Projetos
+
+Confira meus projetos e estudos no GitHub:
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jacksonquirinodev)
+
+---
+
+### 📫 Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/jacksonquirino)
+
+</p>
