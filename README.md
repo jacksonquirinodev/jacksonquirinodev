@@ -12,7 +12,7 @@ Tenho desenvolvido projetos utilizando Python, Django, PostgreSQL e Playwright, 
 ### 🛠️ Tecnologias e ferramentas
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,django,postgres,git,github,vscode,linux,html,css,js,aws,sql,docker" />
+  <img src="https://skillicons.dev/icons?i=python,django,postgres,git,github,vscode,linux,html,css,js,aws,docker" />
 </p>
 
 ---
@@ -27,6 +27,6 @@ Confira meus projetos e estudos no GitHub:
 
 ### 📫 Contato
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/jacksonquirino)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](linkedin.com/in/jacksonquirino)
 
 </p>
